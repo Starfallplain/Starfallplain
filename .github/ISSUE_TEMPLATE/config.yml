@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 封禁申诉 / 玩家纠纷"
+    url: "https://starfallplain.cn/"
+    about: "请加入 QQ 群 1061414886 联系管理员，这类事项不在 issue 中处理"

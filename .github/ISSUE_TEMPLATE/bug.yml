@@ -1,0 +1,73 @@
+name: "🐞 Bug 反馈"
+description: "游戏异常、功能失效、数据问题等"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写完整，信息越详细我们越容易定位问题。
+        提交前请先搜索 Issues 列表，确认没有人反馈过同样的问题。
+
+  - type: input
+    id: ign
+    attributes:
+      label: 游戏 ID
+      description: 你在服务器内的游戏名
+      placeholder: "例如：Steve"
+    validations:
+      required: true
+
+  - type: input
+    id: time
+    attributes:
+      label: 发生时间
+      description: 大致时间，精确到分钟即可
+      placeholder: "例如：2026-03-06 21:30"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 所在位置
+      description: 世界名和坐标
+      placeholder: "例如：主世界 x=120 y=64 z=-340"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你预期会发生什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 做了哪些操作之后出现的？能否稳定复现？
+      placeholder: |
+        1. 打开了……
+        2. 点击了……
+        3. 然后就出现了……
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或录屏
+      description: 直接把图片拖进输入框即可上传
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 其他可能有帮助的信息（可选）
+    validations:
+      required: false

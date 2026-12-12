@@ -1,0 +1,33 @@
+name: "💡 建议"
+description: "对服务器玩法、插件、规则的改进建议"
+title: "[建议] "
+labels: ["新功能"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出建议！请说明你的想法以及它能带来什么改善。
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的建议
+      description: 想要什么功能或改动？
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么需要
+      description: 这个建议能解决什么问题、带来什么好处？
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充说明
+      description: 参考其他服务器的做法、截图等（可选）
+    validations:
+      required: false
